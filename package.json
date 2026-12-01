@@ -9,7 +9,7 @@
 	},
 	"dependencies": {
 		"chart-service": "git+https://gitlab.wikimedia.org/repos/mediawiki/services/chart-renderer.git#543b8eec4fa9f56110f3fa3d6957c077e5dc4438",
-		"jose": "^6.1.0"
+		"jose": "^6.2.18"
 	},
 	"devDependencies": {
 		"@types/aws-lambda": "^8.10.152",
