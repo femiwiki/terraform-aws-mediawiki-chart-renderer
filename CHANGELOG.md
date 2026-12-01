@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/compare/v0.1.1...v0.2.0) (2026-12-01)
+
+
+### Features
+
+* run the renderer on Node.js 26 ([#30](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/issues/30)) ([3f5a815](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/commit/3f5a815f99e4f64e9cff65e8333158f4f75d84dc))
+
 ## [0.1.1](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/compare/v0.1.0...v0.1.1) (2026-10-27)
 
 
