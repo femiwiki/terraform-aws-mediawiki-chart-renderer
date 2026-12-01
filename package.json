@@ -4,7 +4,7 @@
 	"description": "Renders charts for MediaWiki's Chart extension on AWS Lambda",
 	"license": "MIT",
 	"scripts": {
-		"build": "esbuild src/handler.ts --bundle --platform=node --target=node22 --format=cjs --minify --legal-comments=linked --outfile=dist/index.js && node scripts/zip.mjs",
+		"build": "esbuild src/handler.ts --bundle --platform=node --target=node26 --format=cjs --minify --legal-comments=linked --outfile=dist/index.js && node scripts/zip.mjs",
 		"test": "npm run build && node --test"
 	},
 	"dependencies": {
