@@ -2,7 +2,7 @@ resource "aws_lambda_function" "this" {
   function_name    = var.name
   description      = "Renders charts for MediaWiki's Chart extension"
   role             = aws_iam_role.this.arn
-  runtime          = "nodejs22.x"
+  runtime          = "nodejs26.x"
   architectures    = ["arm64"]
   handler          = "index.handler"
   filename         = "${path.module}/dist/renderer.zip"
