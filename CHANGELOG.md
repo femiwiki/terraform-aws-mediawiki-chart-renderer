@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/compare/v0.2.0...v0.2.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** Bump jose from 6.2.13 to 6.2.18 ([#29](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/issues/29)) ([87edf0e](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/commit/87edf0ee032142c827d1e68fa9177d176e268ce3))
+
 ## [0.2.0](https://github.com/femiwiki/terraform-aws-mediawiki-chart-renderer/compare/v0.1.1...v0.2.0) (2026-12-01)
 
 
